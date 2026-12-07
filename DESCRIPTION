@@ -1,7 +1,7 @@
 Package: mlumr
 Title: Multilevel Unanchored Meta-Regression for Indirect Treatment
         Comparisons
-Version: 0.2.1
+Version: 0.2.2
 Authors@R: c(
     person("Ahmad", "Sofi-Mahmudi", , "a.sofimahmudi@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0001-6829-0823")),
@@ -44,10 +44,10 @@ Config/testthat/edition: 3
 VignetteBuilder: knitr, R.rsp
 Config/roxygen2/version: 8.1.0
 NeedsCompilation: yes
-Packaged: 2026-12-03 04:37:28 UTC; choxos
+Packaged: 2026-12-06 05:08:31 UTC; choxos
 Author: Ahmad Sofi-Mahmudi [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-6829-0823>),
   Conor Chandler [aut] (ORCID: <https://orcid.org/0000-0002-1365-9002>)
 Maintainer: Ahmad Sofi-Mahmudi <a.sofimahmudi@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-12-03 12:00:02 UTC
+Date/Publication: 2026-12-07 15:10:08 UTC
